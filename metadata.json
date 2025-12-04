@@ -1,0 +1,7 @@
+{
+  "name": " Hand-Particles",
+  "description": "Interactive 3D particle system controlled by hand gestures and powered by Gemini API for asset generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
